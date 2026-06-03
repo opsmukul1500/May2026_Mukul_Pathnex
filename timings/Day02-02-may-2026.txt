@@ -1,0 +1,9 @@
+What I did today
+
+2 hours Terraform
+1 hour Git
+1 hour Linux
+Tomorrow
+
+Ansible
+Docker
