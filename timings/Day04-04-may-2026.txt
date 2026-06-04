@@ -1,0 +1,12 @@
+What I did today
+
+2 hours Terraform
+1 hour Git
+1 hour Linux
+2 hour docker command practice
+1 hour read the architecture of kub8
+Tomorrow
+
+Ansible
+Docker
+
